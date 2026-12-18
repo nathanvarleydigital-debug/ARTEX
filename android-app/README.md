@@ -40,5 +40,9 @@ The source is built by GitHub Actions; because this repository is public, the
 build run and debug APK artifact may be visible to anyone. The artifact is
 retained for seven days.
 
+The current debug APK is also available as
+[`ARTEX-Field-v1.0.0-debug.apk`](downloads/ARTEX-Field-v1.0.0-debug.apk) in the
+public repository for direct download.
+
 Enter the HTTPS origin of an ARTEX server at sign-in, for example
 `https://artex.example.com`. Local HTTP endpoints are intentionally rejected.

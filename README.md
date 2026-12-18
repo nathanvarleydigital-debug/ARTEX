@@ -404,6 +404,12 @@ The UI listens on `127.0.0.1` by default. To reach it from another machine (or f
 ARTEX runs inside WSL), set `ARTEX_BIND_ADDR=0.0.0.0` in `.env` (the setup token still protects the
 first-run claim), or keep loopback and use a reverse proxy or SSH tunnel.
 
+### Android companion
+
+The native [ARTEX Field app](android-app/README.md) provides a read-only mobile view of assessment
+status and recent findings. It requires an HTTPS ARTEX server and does not execute Kali tools or
+control assessments.
+
 ### Option 2: Docker (Compose checkout build or prebuilt GHCR image)
 
 Build from a checkout with Docker Compose:
